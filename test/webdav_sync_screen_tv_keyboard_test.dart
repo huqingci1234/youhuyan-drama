@@ -12,7 +12,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// 等输入框必须在遥控模式下强制调起原生键盘，否则遥控器根本填不了
 /// （issue #166）。
 void main() {
-  const MethodChannel channel = MethodChannel('apexduanju/device');
+  const MethodChannel channel = MethodChannel('youhuyan.drama/device');
   final List<String> calls = <String>[];
 
   setUp(() {
