@@ -1,8 +1,8 @@
 <div align="center">
   <img src="assets/images/logo-transparent.svg" alt="ApexDrama Logo" width="160">
-  <h1>ApexDrama</h1>
+  <h1>尤湖沿短剧</h1>
 
-  第三方短剧客户端，非官方、免登录、免费使用。
+  基于 ApexDrama 开源项目二次开发的短剧客户端，保留原作者与项目来源。
 
   简体中文 | [English](README_EN.md)
 
