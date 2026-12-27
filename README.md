@@ -6,11 +6,11 @@
 
   简体中文 | [English](README_EN.md)
 
-  [![Release](https://img.shields.io/github/v/release/Sxuan-Coder/open-apex-drama?style=flat&color=3DDC84&logo=github&logoColor=white&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC)](https://github.com/huqingci1234/youhuyan-drama/releases/latest) [![Platforms](https://img.shields.io/badge/Platforms-Android%20%C2%B7%20iOS%20%C2%B7%20Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-3DDC84?style=flat)](https://github.com/huqingci1234/youhuyan-drama/releases/latest)
+  [![Release](https://img.shields.io/github/v/release/huqingci1234/youhuyan-drama?style=flat&color=3DDC84&logo=github&logoColor=white&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC)](https://github.com/huqingci1234/youhuyan-drama/releases/latest) [![Platforms](https://img.shields.io/badge/Platforms-Android%20%C2%B7%20iOS%20%C2%B7%20Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-3DDC84?style=flat)](https://github.com/huqingci1234/youhuyan-drama/releases/latest)
 
   <a href="https://trendshift.io/repositories/367301?utm_source=trendshift-badge&utm_medium=badge&utm_campaign=badge-trendshift-367301" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/367301/daily?language=Dart" alt="Sxuan-Coder%2Fopen-apex-drama | Trendshift" width="250" height="55"></a>
 
-  [![Downloads](https://img.shields.io/github/downloads/Sxuan-Coder/open-apex-drama/total?style=flat&color=FFD559)](https://github.com/huqingci1234/youhuyan-drama/releases/latest)
+  [![Downloads](https://img.shields.io/github/downloads/huqingci1234/youhuyan-drama/total?style=flat&color=FFD559)](https://github.com/huqingci1234/youhuyan-drama/releases/latest)
   [![License](https://img.shields.io/badge/License-AGPL_v3-blue?style=flat)](https://www.gnu.org/licenses/agpl-3.0)
   [![官网](https://img.shields.io/badge/官网-apexdrama.sxapex.com-FF6B9D?style=flat&logo=googlechrome&logoColor=white)](https://apexdrama.sxapex.com)
   [![Telegram](https://img.shields.io/badge/Telegram-ApexDrama-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/ApexDrama)
