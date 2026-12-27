@@ -52,8 +52,10 @@ jobs:
           set -euo pipefail
           APK=build/app/outputs/flutter-apk/app-debug.apk
           test -s "$APK"
-          aapt dump badging "$APK" | grep -F "package: name='com.youhuyan.drama'"
-          aapt dump badging "$APK" | grep -F "application-label:'尤湖沿短剧'"
+          AAPT="$(find "$ANDROID_HOME/build-tools" -type f -name aapt | sort -V | tail -n 1)"
+          test -x "$AAPT"
+          "$AAPT" dump badging "$APK" | grep -F "package: name='com.youhuyan.drama'"
+          "$AAPT" dump badging "$APK" | grep -F "application-label:'尤湖沿短剧'"
           mkdir -p dist
           cp "$APK" dist/YouhuyanDrama-debug.apk
 
