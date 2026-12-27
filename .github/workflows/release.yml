@@ -461,7 +461,7 @@ jobs:
             # 平台安装说明不在此重复（README 已有）。
             if [ "$existed" = false ]; then
               gh release create "v$ver" \
-                --title "ApexDrama v$ver" \
+                --title "尤湖沿短剧 v$ver" \
                 --generate-notes \
                 --verify-tag \
                 --prerelease \
@@ -470,7 +470,7 @@ jobs:
             gh release view "v$ver" --json body -q .body > BODY.md
             python3 tool/build_release_notes.py "$ver" < BODY.md > NOTES.md
             gh release edit "v$ver" \
-              --title "ApexDrama v$ver" \
+              --title "尤湖沿短剧 v$ver" \
               --notes-file NOTES.md
             if [ "$existed" = true ]; then
               gh release upload "v$ver" "${assets[@]}" --clobber
@@ -478,26 +478,26 @@ jobs:
           elif [ "$existed" = true ]; then
             if [ "$mode" = "stable" ]; then
               gh release edit "v$ver" \
-                --title "ApexDrama v$ver" \
+                --title "尤湖沿短剧 v$ver" \
                 --latest \
                 --draft=false \
                 --prerelease=false \
                 --notes-file NOTES.md
             else
               gh release edit "v$ver" \
-                --title "ApexDrama v$ver" \
+                --title "尤湖沿短剧 v$ver" \
                 --notes-file NOTES.md
             fi
             gh release upload "v$ver" "${assets[@]}" --clobber
           elif [ "$mode" = "stable" ]; then
             gh release create "v$ver" \
-              --title "ApexDrama v$ver" \
+              --title "尤湖沿短剧 v$ver" \
               --notes-file NOTES.md \
               --verify-tag \
               "${assets[@]}"
           else
             gh release create "v$ver" \
-              --title "ApexDrama v$ver" \
+              --title "尤湖沿短剧 v$ver" \
               --notes-file NOTES.md \
               --verify-tag \
               --prerelease \
