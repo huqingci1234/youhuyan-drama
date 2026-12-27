@@ -10,7 +10,7 @@ import 'package:flutter/services.dart';
 class ApkInstaller {
   const ApkInstaller._();
 
-  static const MethodChannel _channel = MethodChannel('apexduanju/install');
+  static const MethodChannel _channel = MethodChannel('youhuyan.drama/install');
 
   /// 是否已允许安装未知应用；非 Android 恒为 true。
   static Future<bool> canInstall() async {
