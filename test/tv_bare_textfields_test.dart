@@ -17,7 +17,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// TextField：光聚焦不弹键盘、按确定键也没反应（与 issue #166 同根）。
 /// 打开弹窗（autofocus 落焦）时就应强制调起系统输入法；非遥控模式不调起。
 void main() {
-  const MethodChannel channel = MethodChannel('apexduanju/device');
+  const MethodChannel channel = MethodChannel('youhuyan.drama/device');
   final List<String> calls = <String>[];
 
   setUp(() {
