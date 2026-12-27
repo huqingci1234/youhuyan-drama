@@ -7,7 +7,7 @@ import 'package:flutter/services.dart';
 /// 判定用官方声明：Leanback 是 Android TV 认证设备的系统特性，杂牌盒子
 /// 即使没过认证，`UiModeManager` 报的 TELEVISION 一般也兜得住；两者取 OR。
 /// 三星 DeX 报 DESKTOP 不报 TELEVISION，手机接大屏不会误判。
-const MethodChannel _deviceChannel = MethodChannel('apexduanju/device');
+const MethodChannel _deviceChannel = MethodChannel('youhuyan.drama/device');
 
 /// 设备支持的 ABI 列表（首个为首选 ABI）；非 Android 或通道不可用返回空。
 Future<List<String>> deviceSupportedAbis() async {
