@@ -212,8 +212,8 @@ void main() {
     expect(
       info.downloadUrl,
       UpdateManifest.assetUrl(
-        owner: 'Sxuan-Coder',
-        repo: 'open-apex-drama',
+        owner: 'huqingci1234',
+        repo: 'youhuyan-drama',
         version: '1.5.1',
         target: UpdateTarget.current(
           isWindows: Platform.isWindows,
@@ -377,7 +377,7 @@ void main() {
         request.response.close();
       });
       for (final String bad in <String>[
-        gh('v1.5.1', name).replaceFirst('open-apex-drama', 'attacker-repo'),
+        gh('v1.5.1', name).replaceFirst('youhuyan-drama', 'attacker-repo'),
         gh('v1.5.0', name),
         gh('v1.5.1', name).replaceFirst('https://', 'http://'),
         'https://github.com/huqingci1234/youhuyan-drama/archive/refs/tags/v1.5.1.zip',
