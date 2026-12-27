@@ -550,7 +550,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                   const SizedBox(height: 18),
                   Center(
                     child: Text(
-                      'ApexDrama · 让好剧触手可及',
+                      '尤湖沿短剧 · 甄选好剧，尽在尤湖沿',
                       style: TextStyle(
                         fontSize: 10,
                         height: 1.3,
