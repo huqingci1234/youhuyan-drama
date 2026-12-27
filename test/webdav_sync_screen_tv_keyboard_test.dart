@@ -15,6 +15,8 @@ void main() {
   final List<String> calls = <String>[];
 
   setUp(() {
+    // The CI runner is Linux; these widget tests exercise the Android TV IME bridge.
+    debugDefaultTargetPlatformOverride = TargetPlatform.android;
     SharedPreferences.setMockInitialValues(<String, Object>{});
     calls.clear();
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
@@ -25,6 +27,7 @@ void main() {
   });
 
   tearDown(() {
+    debugDefaultTargetPlatformOverride = null;
     tvControlModeNotifier.value = false;
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
         .setMockMethodCallHandler(channel, null);
