@@ -10,10 +10,10 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 /// 本仓库某个 tag 下的 Release 资产地址（真实 API 返回的就是这个形态）。
 String gh(String tag, String name) =>
-    'https://github.com/Sxuan-Coder/open-apex-drama/releases/download/$tag/$name';
+    'https://github.com/huqingci1234/youhuyan-drama/releases/download/$tag/$name';
 
 const String releasePage =
-    'https://github.com/Sxuan-Coder/open-apex-drama/releases/latest';
+    'https://github.com/huqingci1234/youhuyan-drama/releases/latest';
 
 const String apkDigest =
     'sha256:89af5211e781c5bd478f4d44bd809ba214b07ee89e69947bc8cde7ad1de297ce';
@@ -177,7 +177,7 @@ void main() {
     );
     expect(
       info?.downloadUrl,
-      'https://github.com/Sxuan-Coder/open-apex-drama/releases/latest',
+      'https://github.com/huqingci1234/youhuyan-drama/releases/latest',
     );
   });
 
@@ -252,7 +252,7 @@ void main() {
 
     expect(
       info?.downloadUrl,
-      'https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.5.1/'
+      'https://github.com/huqingci1234/youhuyan-drama/releases/download/v1.5.1/'
       'ApexDrama-1.5.1-linux-x64.tar.gz',
     );
   });
@@ -380,7 +380,7 @@ void main() {
         gh('v1.5.1', name).replaceFirst('open-apex-drama', 'attacker-repo'),
         gh('v1.5.0', name),
         gh('v1.5.1', name).replaceFirst('https://', 'http://'),
-        'https://github.com/Sxuan-Coder/open-apex-drama/archive/refs/tags/v1.5.1.zip',
+        'https://github.com/huqingci1234/youhuyan-drama/archive/refs/tags/v1.5.1.zip',
         'https://gh-proxy.com/${gh('v1.5.1', name)}',
       ]) {
         current = bad;
@@ -732,7 +732,7 @@ void main() {
       );
       expect(
         info?.downloadUrl,
-        'https://github.com/Sxuan-Coder/open-apex-drama/releases/tag/v1.8.3',
+        'https://github.com/huqingci1234/youhuyan-drama/releases/tag/v1.8.3',
       );
     });
 
@@ -762,7 +762,7 @@ void main() {
 
   group('macOS 资产筛选', () {
     const String releasePage =
-        'https://github.com/Sxuan-Coder/open-apex-drama/releases/latest';
+        'https://github.com/huqingci1234/youhuyan-drama/releases/latest';
 
     Map<String, String> asset(String name) => <String, String>{
       'name': name,
@@ -796,7 +796,7 @@ void main() {
 
   group('iOS 资产筛选', () {
     const String releasePage =
-        'https://github.com/Sxuan-Coder/open-apex-drama/releases/latest';
+        'https://github.com/huqingci1234/youhuyan-drama/releases/latest';
 
     Map<String, String> asset(String name) => <String, String>{
       'name': name,
@@ -849,7 +849,7 @@ void main() {
 
   group('Android 资产筛选与 ABI', () {
     const String releasePage =
-        'https://github.com/Sxuan-Coder/open-apex-drama/releases/latest';
+        'https://github.com/huqingci1234/youhuyan-drama/releases/latest';
 
     Map<String, String> asset(String name) => <String, String>{
       'name': name,
