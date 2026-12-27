@@ -1,4 +1,4 @@
-package com.apex.apexduanju
+package com.youhuyan.drama
 
 import android.app.UiModeManager
 import android.content.Context
@@ -22,9 +22,9 @@ import io.flutter.plugin.common.MethodChannel
  */
 class MainActivity : FlutterActivity() {
     private companion object {
-        const val TAG = "ApexMainActivity"
-        const val CHANNEL = "apexduanju/install"
-        const val DEVICE_CHANNEL = "apexduanju/device"
+        const val TAG = "YouhuyanDramaMainActivity"
+        const val CHANNEL = "youhuyan.drama/install"
+        const val DEVICE_CHANNEL = "youhuyan.drama/device"
     }
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
