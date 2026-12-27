@@ -154,7 +154,7 @@ class _BrandCard extends StatelessWidget {
         ),
         const SizedBox(height: 14),
         Text(
-          'ApexDrama',
+          '尤湖沿短剧',
           style: TextStyle(
             fontSize: 21,
             height: 1.2,
