@@ -11,6 +11,6 @@ const String upstreamRepoUrl = 'https://github.com/$upstreamRepoOwner/$upstreamR
 const String projectAuthorName = upstreamRepoOwner;
 const String projectAuthorUrl = 'https://github.com/$upstreamRepoOwner';
 
-const String projectWebsiteUrl = 'https://huqingci1234.github.io/youhuyan-drama/';
-const String projectWebsiteShort = '尤湖沿短剧项目主页';
+const String projectWebsiteUrl = 'https://github.com/huqingci1234/youhuyan-drama';
+const String projectWebsiteShort = 'GitHub 项目仓库';
 const String projectSlogan = '甄选好剧，尽在尤湖沿';
