@@ -4,9 +4,9 @@
 
 ## 仓库定位（关键）
 
-`Sxuan-Coder/open-apex-drama` 是**唯一主仓**：代码、文档、tag、CI 与 Release 全部在这里完成。
+`huqingci1234/youhuyan-drama` 是本项目的**正式维护仓库**：代码、文档、tag、CI 与 Release 全部在这里完成。上游 `Sxuan-Coder/open-apex-drama` 仅作为原始开源项目与上游更新来源。
 
-- 应用内更新读取 `api.github.com/repos/Sxuan-Coder/open-apex-drama/releases/latest`
+- 应用内更新读取 `api.github.com/repos/huqingci1234/youhuyan-drama/releases/latest`
   （见 `lib/services/update_service.dart`），**发版必须发在本仓 Release**。
 - 历史私有仓已归档，不再接收代码，也不要再往它发 Release——发错仓库用户收不到更新。
 
@@ -122,7 +122,7 @@ powershell -ExecutionPolicy Bypass -File tool\package_windows.ps1
 手动发布（仅 CI 不可用时）：
 
 ```bash
-gh release create v<ver> -R Sxuan-Coder/open-apex-drama \
+gh release create v<ver> -R huqingci1234/youhuyan-drama \
   --title "ApexDrama v<ver>" --notes-file <说明.md> --target master \
   "dist/ApexDrama-v<ver>-arm64-v8a.apk" \
   "dist/ApexDrama-v<ver>-armeabi-v7a.apk" \
@@ -131,7 +131,7 @@ gh release create v<ver> -R Sxuan-Coder/open-apex-drama \
   "dist/ApexDrama-<ver>_ios_unsigned.ipa"
 
 # 校验
-gh api repos/Sxuan-Coder/open-apex-drama/releases/latest --jq '.tag_name, .name'
+gh api repos/huqingci1234/youhuyan-drama/releases/latest --jq '.tag_name, .name'
 ```
 
 ## 分支与 PR 门禁
@@ -213,7 +213,7 @@ RUN=<run-id>
 gh run download $RUN -n android -D /tmp/rel
 gh run download $RUN -n windows -D /tmp/rel
 # 用 updates.json 的 notes 生成 NOTES.md 后：
-gh release create v<ver> -R Sxuan-Coder/open-apex-drama \
+gh release create v<ver> -R huqingci1234/youhuyan-drama \
   --title "ApexDrama v<ver>" --notes-file NOTES.md --target master \
   /tmp/rel/ApexDrama-v<ver>-arm64-v8a.apk \
   /tmp/rel/ApexDrama-v<ver>-armeabi-v7a.apk \
