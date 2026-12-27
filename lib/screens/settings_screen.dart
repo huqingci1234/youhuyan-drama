@@ -384,6 +384,31 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
     }
   }
 
+  /// 展示内置微信赞赏码；图片随 APK 打包，离线也可查看。
+  Future<void> _showDonationQr() async {
+    await showDialog<void>(
+      context: context,
+      builder: (BuildContext dialogContext) => AlertDialog(
+        title: const Text('微信赞赏支持'),
+        content: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 360, maxHeight: 420),
+          child: Image.asset(
+            'assets/images/wechat-donation.png',
+            fit: BoxFit.contain,
+            filterQuality: FilterQuality.high,
+          ),
+        ),
+        actions: <Widget>[
+          TextButton(
+            autofocus: true,
+            onPressed: () => Navigator.of(dialogContext).pop(),
+            child: const Text('关闭'),
+          ),
+        ],
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final AppColors colors = context.colors;
@@ -530,6 +555,12 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                         icon: Icons.cleaning_services_outlined,
                         title: '存储与缓存',
                         onTap: () => openStorageSettings(context),
+                      ),
+                      SettingTile(
+                        icon: Icons.volunteer_activism_outlined,
+                        title: '微信赞赏',
+                        value: '支持尤湖沿短剧',
+                        onTap: _showDonationQr,
                       ),
                       SettingTile(
                         icon: Icons.info_outline_rounded,
@@ -792,6 +823,12 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
         SettingsGroup(
           children: <Widget>[
             if (UpdateService.isSupported) ...[_updateTile(), _updateChannelTile()],
+            SettingTile(
+              icon: Icons.volunteer_activism_outlined,
+              title: '微信赞赏',
+              value: '支持尤湖沿短剧',
+              onTap: _showDonationQr,
+            ),
             SettingTile(
               icon: Icons.info_outline_rounded,
               title: '关于我们',
