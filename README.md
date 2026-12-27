@@ -6,11 +6,11 @@
 
   简体中文 | [English](README_EN.md)
 
-  [![Release](https://img.shields.io/github/v/release/Sxuan-Coder/open-apex-drama?style=flat&color=3DDC84&logo=github&logoColor=white&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC)](https://github.com/Sxuan-Coder/open-apex-drama/releases/latest) [![Platforms](https://img.shields.io/badge/Platforms-Android%20%C2%B7%20iOS%20%C2%B7%20Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-3DDC84?style=flat)](https://github.com/Sxuan-Coder/open-apex-drama/releases/latest)
+  [![Release](https://img.shields.io/github/v/release/Sxuan-Coder/open-apex-drama?style=flat&color=3DDC84&logo=github&logoColor=white&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC)](https://github.com/huqingci1234/youhuyan-drama/releases/latest) [![Platforms](https://img.shields.io/badge/Platforms-Android%20%C2%B7%20iOS%20%C2%B7%20Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-3DDC84?style=flat)](https://github.com/huqingci1234/youhuyan-drama/releases/latest)
 
   <a href="https://trendshift.io/repositories/367301?utm_source=trendshift-badge&utm_medium=badge&utm_campaign=badge-trendshift-367301" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/367301/daily?language=Dart" alt="Sxuan-Coder%2Fopen-apex-drama | Trendshift" width="250" height="55"></a>
 
-  [![Downloads](https://img.shields.io/github/downloads/Sxuan-Coder/open-apex-drama/total?style=flat&color=FFD559)](https://github.com/Sxuan-Coder/open-apex-drama/releases/latest)
+  [![Downloads](https://img.shields.io/github/downloads/Sxuan-Coder/open-apex-drama/total?style=flat&color=FFD559)](https://github.com/huqingci1234/youhuyan-drama/releases/latest)
   [![License](https://img.shields.io/badge/License-AGPL_v3-blue?style=flat)](https://www.gnu.org/licenses/agpl-3.0)
   [![官网](https://img.shields.io/badge/官网-apexdrama.sxapex.com-FF6B9D?style=flat&logo=googlechrome&logoColor=white)](https://apexdrama.sxapex.com)
   [![Telegram](https://img.shields.io/badge/Telegram-ApexDrama-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/ApexDrama)
@@ -153,7 +153,7 @@
 
 ## 下载与安装
 
-前往 [Releases](https://github.com/Sxuan-Coder/open-apex-drama/releases/latest) 选择对应平台的安装包。
+前往 [Releases](https://github.com/huqingci1234/youhuyan-drama/releases/latest) 选择对应平台的安装包。
 
 - **Android**：下载 APK，按系统提示允许安装。
 - **Windows**：下载 setup.exe 安装器，或解压便携版 zip 后运行。
@@ -211,7 +211,7 @@ Go 核心（见 [docs/build.md](docs/build.md) 的 Linux 桌面开发一节）�
 最简入门：
 
 ```bash
-git clone https://github.com/Sxuan-Coder/open-apex-drama.git
+git clone https://github.com/huqingci1234/youhuyan-drama.git
 cd open-apex-drama
 flutter pub get
 flutter run                              # 调试运行，有多个设备时会让你选
