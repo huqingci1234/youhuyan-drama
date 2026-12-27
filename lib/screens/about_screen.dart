@@ -84,7 +84,7 @@ class _AboutScreenState extends State<AboutScreen> {
                       ),
                       SettingTile(
                         icon: Icons.star_outline_rounded,
-                        title: '给 open-apex-drama 点 Star',
+                        title: '给尤湖沿短剧点 Star',
                         value: 'GitHub',
                         showDivider: false,
                         iconSize: 20,
@@ -102,7 +102,7 @@ class _AboutScreenState extends State<AboutScreen> {
                   ),
                   const SizedBox(height: 24),
                   Text(
-                    'ApexDrama 是一款基于开源 SDK 的第三方短剧客户端：'
+                    '尤湖沿短剧基于 ApexDrama 开源项目进行二次开发，保留原作者及上游项目来源。'
                     '非官方、免登录，追剧 / 收藏 / 历史与个人资料等数据'
                     '全部保存在你的设备上，不依赖任何后端账号体系。'
                     '项目在 GitHub 开源，喜欢的话去给 '
