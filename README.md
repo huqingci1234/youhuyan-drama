@@ -263,6 +263,7 @@ flutter run --dart-define=USE_MOCK=true  # 用内置假数据启动，不连真�
 
 <!-- contributors:start -->
 <a href="https://github.com/Sxuan-Coder"><img src="https://github.com/Sxuan-Coder.png?size=64" width="48" height="48" alt="Sxuan-Coder" title="Sxuan-Coder"></a>
+<a href="https://github.com/huqingci1234"><img src="https://github.com/huqingci1234.png?size=64" width="48" height="48" alt="huqingci1234" title="huqingci1234"></a>
 <a href="https://github.com/jsjllymxbl"><img src="https://github.com/jsjllymxbl.png?size=64" width="48" height="48" alt="jsjllymxbl" title="jsjllymxbl"></a>
 <a href="https://github.com/Baiqibushitouxiang"><img src="https://github.com/Baiqibushitouxiang.png?size=64" width="48" height="48" alt="Baiqibushitouxiang" title="Baiqibushitouxiang"></a>
 <a href="https://github.com/ELDment"><img src="https://github.com/ELDment.png?size=64" width="48" height="48" alt="ELDment" title="ELDment"></a>
